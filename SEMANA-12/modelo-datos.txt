@@ -1,0 +1,24 @@
+Causa: Petición contra aumento desproporcionado de tarifas de Vanti
+id: 2345
+titulo: Queja Ciudadana 
+descripcion: Vecinos de Bogotá exigen a la empresa Vanti el desmonte del incremento en la tarifa
+del servicio de gas natural, considerándolo abusivo. 
+Más de mil personas radicaron derechos de petición en una 'Peticionatón' 
+organizada por el concejal Cuesta
+fecha: 03/05/2016
+
+Apoyo:  Causa 1° (queja ciudadana)
+id: 2345
+causa_id:  Causa 1°
+nombre: Carlos Rodríguez Moctezuma, CC 80.123.456 de Bogotá
+fecha: 2026/03/01
+
+Causa: Agrupa la petición ciudadana: qué se solicita (ej. desmonte de aumento de tarifas), 
+a quién va dirigida (ej. Vanti), y cuándo se inició. Cada causa es el expediente principal 
+de una solicitud o denuncia.
+
+Apoyo: Registra cada adhesión individual. En el ejemplo, 
+cada fila representa un ciudadano que respaldó la causa contra Vanti. 
+Sirve para contar firmas, evitar duplicados 
+(validando que una misma persona no apoye dos veces) y dejar evidencia de quiénes apoyaron 
+la petición.

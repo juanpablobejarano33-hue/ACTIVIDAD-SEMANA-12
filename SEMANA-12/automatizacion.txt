@@ -1,0 +1,17 @@
+📢 NUEVA PETICIÓN CIUDADANA REGISTRADA
+
+ID de causa: #{{id}}
+Título: {{titulo}}
+Resumen breve: {{descripcion | truncate(80)}}
+Fecha de creación: {{fecha}}
+Número de apoyos iniciales: 0
+
+🔗 Enlace para revisar en el panel: https://plataforma.gov.co/causas/{{id}}
+
+Flujo en n8n (conexión)
+
+: Trigger (Webhook o Schedule) detecta la nueva causa.
+
+: Función "IF" filtra para que solo se dispare si el estado es "publicada" (evita notificar borradores).
+
+: Acción "Telegram Send Message" envía el mensaje al canal o grupo privado de administradores/moderadores.

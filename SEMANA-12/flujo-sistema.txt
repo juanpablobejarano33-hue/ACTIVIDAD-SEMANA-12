@@ -1,0 +1,7 @@
+
+1. Autenticación y acceso. 
+2. Creación de la causa. 
+3. Apoyo ciudadano con un solo clic.
+4. Conteo en tiempo real y validación de la queja en tiempo real.
+5. Generación automática del PDF formal.
+6. Notificación, entrega y cierre del ciclo.
